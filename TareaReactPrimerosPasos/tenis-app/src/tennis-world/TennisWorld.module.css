@@ -1,0 +1,89 @@
+.appContainer {
+  font-family: 'Arial', sans-serif;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Estilos para WelcomeCourt */
+.welcomeSection {
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  background-color: #fff;
+}
+
+.welcomeTitle {
+  color: #2ecc71;
+  margin-bottom: 10px;
+}
+
+.welcomeImage {
+  width: 200px;
+  border-radius: 10px;
+  margin-top: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Estilos para MatchScore */
+.scoreContainer {
+  margin-top: 20px;
+  padding: 20px;
+  background-color: #f4f4f4;
+  border-radius: 10px;
+  box-shadow: inset 0 0 10px rgba(0,0,0,0.05);
+}
+
+.scoreDisplay {
+  display: flex;
+  justify-content: space-around;
+  font-size: 24px;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.controls {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.resetButton {
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.resetButton:hover {
+  background-color: #c0392b;
+}
+
+/* Estilos para PlayerRanking */
+.rankingContainer {
+  margin-top: 20px;
+}
+
+.rankingList {
+  list-style: none;
+  padding: 0;
+}
+
+.playerItem {
+  padding: 10px;
+  margin: 5px 0;
+  border: 1px solid #ccc;
+  background-color: white;
+  cursor: grab;
+  border-radius: 5px;
+  transition: transform 0.1s;
+}
+
+.playerItem:active {
+  cursor: grabbing;
+  background-color: #e8f8f5;
+}
